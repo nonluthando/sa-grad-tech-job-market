@@ -1,0 +1,14 @@
+{
+  "source": "lever",
+  "source_name": "Yassir",
+  "source_token": "Yassir",
+  "endpoint": "https://api.lever.co/v0/postings/Yassir?mode=json&limit=500",
+  "collected_at": "2026-11-30T01:57:21.712687+00:00",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "content_sha256": "742a52c2361fa3b6abddb8deccc042dbbd6171071d2092de0a0fed0e0351d19c",
+  "byte_count": 1128860,
+  "source_job_count": 119,
+  "raw_file": "20261130T015721712687Z.json",
+  "employer_id": "yassir"
+}

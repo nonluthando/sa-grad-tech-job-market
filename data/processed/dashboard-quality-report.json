@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "source_window_start": "2026-08-08T19:57:22.760851+00:00",
-  "source_window_end": "2026-11-29T13:25:36.498712+00:00",
-  "dashboard_job_count": 3986,
+  "source_window_end": "2026-11-30T01:57:21.712687+00:00",
+  "dashboard_job_count": 3988,
   "dashboard_skill_row_count": 9391,
   "target_market_job_count": 326,
   "non_talent_pool_target_market_job_count": 319,
   "early_career_target_job_count": 52,
   "talent_pool_job_count": 72,
   "jobs_with_skills_count": 2133,
-  "jobs_without_skills_count": 1853,
+  "jobs_without_skills_count": 1855,
   "target_jobs_with_skills_count": 274,
   "target_skill_coverage_rate": 0.8404907975460123,
   "unique_technology_count": 91,
@@ -20,14 +20,14 @@
     "internship": 145,
     "junior": 661,
     "mid_level": 257,
-    "senior": 2065,
-    "unspecified": 827
+    "senior": 2066,
+    "unspecified": 828
   },
   "workplace_type_counts": {
     "hybrid": 465,
-    "on_site": 306,
+    "on_site": 307,
     "remote": 1232,
-    "unspecified": 1983
+    "unspecified": 1984
   },
   "employer_counts": {
     "Binance": 498,
@@ -39,18 +39,18 @@
     "Mama Money": 22,
     "Nedbank": 782,
     "Ozow": 16,
-    "Standard Bank": 715,
+    "Standard Bank": 716,
     "TFG": 35,
     "Takealot Group": 91,
     "Theodo": 187,
-    "Yassir": 239,
+    "Yassir": 240,
     "impact.com": 169
   },
   "industry_counts": {
-    "Banks, insurance and financial services": 1856,
+    "Banks, insurance and financial services": 1857,
     "Fintech and payments": 559,
     "Foreign and remote-first": 803,
-    "Product, software and e-commerce": 581,
+    "Product, software and e-commerce": 582,
     "Software consultancies and engineering firms": 187
   },
   "province_counts": {
@@ -58,8 +58,8 @@
     "Free State": 8,
     "Gauteng": 944,
     "KwaZulu-Natal": 50,
-    "Western Cape": 354,
-    "unspecified": 2612
+    "Western Cape": 355,
+    "unspecified": 2613
   },
   "capability_mention_counts": {
     "AI and Machine Learning": 1956,
@@ -172,13 +172,13 @@
     "scikit-learn": 14
   },
   "missing_value_counts": {
-    "province": 2612,
-    "workplace_type": 1983,
-    "effective_role_level": 827,
+    "province": 2613,
+    "workplace_type": 1984,
+    "effective_role_level": 828,
     "industry": 0
   },
   "jobs_with_data_quality_issues_count": 407,
-  "jobs_with_extraction_warnings_count": 1853,
+  "jobs_with_extraction_warnings_count": 1855,
   "warnings": [
     "high_unknown_workplace_share"
   ]
