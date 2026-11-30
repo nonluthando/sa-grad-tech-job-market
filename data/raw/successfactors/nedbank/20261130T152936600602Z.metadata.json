@@ -1,0 +1,16 @@
+{
+  "source": "successfactors",
+  "source_name": "Nedbank",
+  "source_token": "nedbank",
+  "endpoint": "https://jobs.nedbank.co.za/go/All/2886801/",
+  "collected_at": "2026-11-30T15:29:36.600602+00:00",
+  "http_status": 200,
+  "content_type": "application/vnd.sa-tech-job-market.successfactors+json",
+  "content_sha256": "0ccd757f1236a23948b86804b430b21ebb4e98e1ee39e28386785dd47c47d581",
+  "byte_count": 5348692,
+  "source_job_count": 44,
+  "raw_file": "20261130T152936600602Z.json",
+  "employer_id": "nedbank",
+  "listing_page_count": 2,
+  "detail_page_count": 44
+}

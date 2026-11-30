@@ -1,0 +1,14 @@
+{
+  "source": "greenhouse",
+  "source_name": "Impact.com",
+  "source_token": "impact",
+  "endpoint": "https://boards-api.greenhouse.io/v1/boards/impact/jobs?content=true",
+  "collected_at": "2026-11-30T15:29:36.600602+00:00",
+  "http_status": 200,
+  "content_type": "application/json",
+  "content_sha256": "89fd6b8097a098033d37e8154ad160d9483a782a56fe9997b20a8b67d392fe9e",
+  "byte_count": 818065,
+  "source_job_count": 65,
+  "raw_file": "20261130T152936600602Z.json",
+  "employer_id": "impact-com"
+}

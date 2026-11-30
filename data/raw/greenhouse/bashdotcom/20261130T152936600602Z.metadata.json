@@ -1,0 +1,14 @@
+{
+  "source": "greenhouse",
+  "source_name": "Bash",
+  "source_token": "bashdotcom",
+  "endpoint": "https://boards-api.greenhouse.io/v1/boards/bashdotcom/jobs?content=true",
+  "collected_at": "2026-11-30T15:29:36.600602+00:00",
+  "http_status": 200,
+  "content_type": "application/json",
+  "content_sha256": "c64c124af5f7bd6f4e4376d4484b50ed30f6dc2edd275373272969ceecb95849",
+  "byte_count": 63670,
+  "source_job_count": 5,
+  "raw_file": "20261130T152936600602Z.json",
+  "employer_id": "tfg"
+}
