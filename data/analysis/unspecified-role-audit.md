@@ -4,14 +4,14 @@ This report reviews South African technology roles whose canonical
 `role_level` remains `unspecified`. Audit buckets are exploratory and
 do not overwrite the production classification.
 
-**Roles audited:** 139
+**Roles audited:** 140
 
 ## Likely level distribution
 
 | Likely level | Count |
 |---|---|
 | ambiguous | 50 |
-| likely_mid_level | 56 |
+| likely_mid_level | 57 |
 | likely_senior | 33 |
 
 ## Employer distribution
@@ -26,8 +26,8 @@ do not overwrite the production classification.
 | Yassir | 3 |
 | Theodo | 2 |
 | Bash | 2 |
+| Mama Money | 2 |
 | Luno | 1 |
-| Mama Money | 1 |
 
 ## Roles
 
@@ -103,6 +103,7 @@ do not overwrite the production classification.
 | likely_mid_level | Impact.com | Email & Marketing Automation Developer | description: 3–5 years of experience |
 | likely_mid_level | Impact.com | Site Reliability Engineer | description: 3+ years |
 | likely_mid_level | Impact.com | Software engineer | description: 4 + years |
+| likely_mid_level | Mama Money | Information Security Engineer | description: 3 to 5 years |
 | likely_mid_level | Mama Money | System Administrator | description: 4+ years |
 | likely_mid_level | Nedbank | Title: ACE Software Developer | description: Min 3 years |
 | likely_mid_level | Nedbank | Title: BI Data Analyst | description: 3–5 Years |
