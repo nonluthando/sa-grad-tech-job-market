@@ -1,0 +1,14 @@
+{
+  "source": "greenhouse",
+  "source_name": "Ozow",
+  "source_token": "ozow",
+  "endpoint": "https://boards-api.greenhouse.io/v1/boards/ozow/jobs?content=true",
+  "collected_at": "2026-12-02T10:54:45.126892+00:00",
+  "http_status": 200,
+  "content_type": "application/json",
+  "content_sha256": "e75fdaabc0f6aa0e545fba456f0843219875b809700db5cd1d5e05bad44f618e",
+  "byte_count": 147125,
+  "source_job_count": 7,
+  "raw_file": "20261202T105445126892Z.json",
+  "employer_id": "ozow"
+}
