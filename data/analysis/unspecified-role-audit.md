@@ -4,23 +4,23 @@ This report reviews South African technology roles whose canonical
 `role_level` remains `unspecified`. Audit buckets are exploratory and
 do not overwrite the production classification.
 
-**Roles audited:** 140
+**Roles audited:** 142
 
 ## Likely level distribution
 
 | Likely level | Count |
 |---|---|
 | ambiguous | 50 |
-| likely_mid_level | 57 |
+| likely_mid_level | 59 |
 | likely_senior | 33 |
 
 ## Employer distribution
 
 | Company | Count |
 |---|---|
-| Nedbank | 61 |
+| Nedbank | 62 |
 | Discovery | 34 |
-| Takealot Group | 18 |
+| Takealot Group | 19 |
 | Impact.com | 14 |
 | Ozow | 3 |
 | Yassir | 3 |
@@ -122,6 +122,7 @@ do not overwrite the production classification.
 | likely_mid_level | Nedbank | Title: Software Developer II | title: Developer II \| description: Min 3 years |
 | likely_mid_level | Nedbank | Title: Software Developer II | title: Developer II \| description: Minimum 3 years |
 | likely_mid_level | Nedbank | Title: Software Developer II | title: Developer II \| description: Min 3 years |
+| likely_mid_level | Nedbank | Title: Software Developer II | title: Developer II \| description: 2+ years |
 | likely_mid_level | Nedbank | Title: Software System Designer I | description: Min 3 years |
 | likely_mid_level | Nedbank | Title: Specialist: Quantitative Analytics | title: Specialist |
 | likely_mid_level | Nedbank | Title: Systems Engineer II | title: Engineer II \| description: 2- 5 years \| description: at least 5 years |
@@ -134,6 +135,7 @@ do not overwrite the production classification.
 | likely_mid_level | Takealot Group | IT Support | description: 3-5 years of experience |
 | likely_mid_level | Takealot Group | IT Support - Cape Town Distribution Centre | description: minimum of 3 years \| description: minimum of 6 years |
 | likely_mid_level | Takealot Group | IT Support - Cape Town Head Office | description: minimum of 3 years \| description: minimum of 6 years |
+| likely_mid_level | Takealot Group | Software Engineer (Android) | description: minimum of 3 years \| description: minimum of 6 years |
 | likely_mid_level | Takealot Group | Software Engineer (Python) | description: 3 to 6 years \| description: 5 to 10 years |
 | likely_mid_level | Takealot Group | Software Engineer (Python) - Supply Chain | description: 3 to 6 years \| description: 10+ years |
 | likely_mid_level | Takealot Group | Web Frontend Engineer | description: 3-4 years |
