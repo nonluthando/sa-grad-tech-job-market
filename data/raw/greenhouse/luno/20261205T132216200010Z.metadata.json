@@ -1,0 +1,14 @@
+{
+  "source": "greenhouse",
+  "source_name": "Luno",
+  "source_token": "luno",
+  "endpoint": "https://boards-api.greenhouse.io/v1/boards/luno/jobs?content=true",
+  "collected_at": "2026-12-05T13:22:16.200010+00:00",
+  "http_status": 200,
+  "content_type": "application/json",
+  "content_sha256": "ae8bfbd5684d679f1494379b5cb45535f5346a99e1786ef0bbd9b7355305c453",
+  "byte_count": 98997,
+  "source_job_count": 9,
+  "raw_file": "20261204T205243462641Z.json",
+  "employer_id": "luno"
+}
