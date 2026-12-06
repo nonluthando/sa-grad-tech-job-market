@@ -1,0 +1,16 @@
+{
+  "source": "successfactors",
+  "source_name": "Discovery",
+  "source_token": "discovery",
+  "endpoint": "https://careers.discovery.co.za/go/All-Jobs/4509301/",
+  "collected_at": "2026-12-06T01:43:05.432448+00:00",
+  "http_status": 200,
+  "content_type": "application/vnd.sa-tech-job-market.successfactors+json",
+  "content_sha256": "76805ed9da8b5ce623807a4e8da9b0136bbcf9f86bd85c1b7525169fe01a0949",
+  "byte_count": 6484618,
+  "source_job_count": 47,
+  "raw_file": "20261206T014305432448Z.json",
+  "employer_id": "discovery",
+  "listing_page_count": 2,
+  "detail_page_count": 47
+}
