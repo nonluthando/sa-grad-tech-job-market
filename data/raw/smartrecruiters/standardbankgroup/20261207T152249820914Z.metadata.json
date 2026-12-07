@@ -1,0 +1,16 @@
+{
+  "source": "smartrecruiters",
+  "source_name": "Standard Bank",
+  "source_token": "standardbankgroup",
+  "endpoint": "https://api.smartrecruiters.com/v1/companies/StandardBankGroup/postings",
+  "collected_at": "2026-12-07T15:22:49.820914+00:00",
+  "http_status": 200,
+  "content_type": "application/vnd.sa-tech-job-market.smartrecruiters+json",
+  "content_sha256": "6e00892dc19ff5727a9aa32a0fc24f8513d4f6f4b6771a11a69b737be945dc17",
+  "byte_count": 1433905,
+  "source_job_count": 96,
+  "raw_file": "20261207T152249820914Z.json",
+  "employer_id": "standard-bank",
+  "listing_page_count": 1,
+  "detail_page_count": 96
+}
