@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "source_window_start": "2026-08-08T19:57:22.760851+00:00",
-  "source_window_end": "2026-12-06T13:31:55.880619+00:00",
-  "dashboard_job_count": 4124,
+  "source_window_end": "2026-12-07T01:54:16.575172+00:00",
+  "dashboard_job_count": 4127,
   "dashboard_skill_row_count": 9572,
   "target_market_job_count": 333,
   "non_talent_pool_target_market_job_count": 326,
   "early_career_target_job_count": 53,
   "talent_pool_job_count": 77,
   "jobs_with_skills_count": 2187,
-  "jobs_without_skills_count": 1937,
+  "jobs_without_skills_count": 1940,
   "target_jobs_with_skills_count": 281,
   "target_skill_coverage_rate": 0.8438438438438438,
   "unique_technology_count": 91,
@@ -17,49 +17,49 @@
   "industry_count": 5,
   "role_level_counts": {
     "graduate": 32,
-    "internship": 146,
+    "internship": 147,
     "junior": 692,
     "mid_level": 263,
-    "senior": 2134,
-    "unspecified": 857
+    "senior": 2135,
+    "unspecified": 858
   },
   "workplace_type_counts": {
     "hybrid": 480,
-    "on_site": 313,
+    "on_site": 314,
     "remote": 1257,
-    "unspecified": 2074
+    "unspecified": 2076
   },
   "employer_counts": {
     "Binance": 498,
     "Canonical": 328,
-    "Discovery": 366,
+    "Discovery": 367,
     "GitLab": 498,
     "Luno": 26,
     "MOO": 51,
     "Mama Money": 22,
-    "Nedbank": 816,
+    "Nedbank": 817,
     "Ozow": 16,
     "Standard Bank": 758,
     "TFG": 36,
     "Takealot Group": 98,
     "Theodo": 197,
-    "Yassir": 242,
+    "Yassir": 243,
     "impact.com": 172
   },
   "industry_counts": {
-    "Banks, insurance and financial services": 1940,
+    "Banks, insurance and financial services": 1942,
     "Fintech and payments": 562,
     "Foreign and remote-first": 826,
-    "Product, software and e-commerce": 599,
+    "Product, software and e-commerce": 600,
     "Software consultancies and engineering firms": 197
   },
   "province_counts": {
     "Eastern Cape": 18,
     "Free State": 8,
-    "Gauteng": 975,
+    "Gauteng": 976,
     "KwaZulu-Natal": 53,
     "Western Cape": 368,
-    "unspecified": 2702
+    "unspecified": 2704
   },
   "capability_mention_counts": {
     "AI and Machine Learning": 2002,
@@ -172,13 +172,13 @@
     "scikit-learn": 14
   },
   "missing_value_counts": {
-    "province": 2702,
-    "workplace_type": 2074,
-    "effective_role_level": 857,
+    "province": 2704,
+    "workplace_type": 2076,
+    "effective_role_level": 858,
     "industry": 0
   },
   "jobs_with_data_quality_issues_count": 408,
-  "jobs_with_extraction_warnings_count": 1937,
+  "jobs_with_extraction_warnings_count": 1940,
   "warnings": [
     "high_unknown_workplace_share"
   ]

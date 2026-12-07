@@ -1,0 +1,14 @@
+{
+  "source": "lever",
+  "source_name": "Mama Money",
+  "source_token": "mamamoney",
+  "endpoint": "https://api.lever.co/v0/postings/mamamoney?mode=json&limit=500",
+  "collected_at": "2026-12-07T01:54:16.575172+00:00",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "content_sha256": "24aafff5e16b1d8ac0adfe64987d220bdd8993ea5e790d96b79468832ba01704",
+  "byte_count": 74390,
+  "source_job_count": 7,
+  "raw_file": "20261203T150458235839Z.json",
+  "employer_id": "mama-money"
+}
