@@ -1,0 +1,14 @@
+{
+  "source": "lever",
+  "source_name": "MOO",
+  "source_token": "moo",
+  "endpoint": "https://api.lever.co/v0/postings/moo?mode=json&limit=500",
+  "collected_at": "2026-12-12T05:54:47.566336+00:00",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "content_sha256": "f74f6a740ab2a6dd4e6e68b2ef3b248230b083cfc655369106f0d3494f1ea5fd",
+  "byte_count": 144630,
+  "source_job_count": 7,
+  "raw_file": "20261212T055447566336Z.json",
+  "employer_id": "moo"
+}
