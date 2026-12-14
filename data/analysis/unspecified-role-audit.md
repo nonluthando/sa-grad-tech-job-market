@@ -4,14 +4,14 @@ This report reviews South African technology roles whose canonical
 `role_level` remains `unspecified`. Audit buckets are exploratory and
 do not overwrite the production classification.
 
-**Roles audited:** 142
+**Roles audited:** 143
 
 ## Likely level distribution
 
 | Likely level | Count |
 |---|---|
 | ambiguous | 50 |
-| likely_mid_level | 59 |
+| likely_mid_level | 60 |
 | likely_senior | 33 |
 
 ## Employer distribution
@@ -19,7 +19,7 @@ do not overwrite the production classification.
 | Company | Count |
 |---|---|
 | Nedbank | 62 |
-| Discovery | 34 |
+| Discovery | 35 |
 | Takealot Group | 19 |
 | Impact.com | 14 |
 | Ozow | 3 |
@@ -94,6 +94,7 @@ do not overwrite the production classification.
 | likely_mid_level | Discovery | Developer | description: minimum 5 years \| description: Minimum 5 years \| description: Minimum 3 years |
 | likely_mid_level | Discovery | Developer | description: minimum 5 years \| description: Minimum 5 years \| description: Minimum 3 years |
 | likely_mid_level | Discovery | Information Security Analyst | description: 3-5 years |
+| likely_mid_level | Discovery | Information Security Analyst - PenTester | description: 3-5 years |
 | likely_mid_level | Discovery | Java Developer | description: 4-5 years |
 | likely_mid_level | Discovery | Java Developer (Intermediate) | description: Minimum 3 years |
 | likely_mid_level | Discovery | Observability Engineer | description: 5+ years \| description: 3+ years |
