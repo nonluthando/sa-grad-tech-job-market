@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "source_window_start": "2026-08-08T19:57:22.760851+00:00",
-  "source_window_end": "2026-12-13T04:28:04.503223+00:00",
-  "dashboard_job_count": 4281,
-  "dashboard_skill_row_count": 9788,
+  "source_window_end": "2026-12-14T03:48:33.498636+00:00",
+  "dashboard_job_count": 4283,
+  "dashboard_skill_row_count": 9792,
   "target_market_job_count": 334,
   "non_talent_pool_target_market_job_count": 327,
   "early_career_target_job_count": 53,
   "talent_pool_job_count": 81,
-  "jobs_with_skills_count": 2250,
-  "jobs_without_skills_count": 2031,
+  "jobs_with_skills_count": 2251,
+  "jobs_without_skills_count": 2032,
   "target_jobs_with_skills_count": 281,
   "target_skill_coverage_rate": 0.8413173652694611,
   "unique_technology_count": 91,
@@ -18,28 +18,28 @@
   "role_level_counts": {
     "graduate": 38,
     "internship": 150,
-    "junior": 728,
+    "junior": 729,
     "mid_level": 269,
-    "senior": 2216,
+    "senior": 2217,
     "unspecified": 880
   },
   "workplace_type_counts": {
     "hybrid": 490,
     "on_site": 320,
-    "remote": 1288,
-    "unspecified": 2183
+    "remote": 1289,
+    "unspecified": 2184
   },
   "employer_counts": {
     "Binance": 498,
     "Canonical": 330,
     "Discovery": 385,
-    "GitLab": 528,
+    "GitLab": 529,
     "Luno": 27,
     "MOO": 51,
     "Mama Money": 22,
     "Nedbank": 844,
     "Ozow": 16,
-    "Standard Bank": 821,
+    "Standard Bank": 822,
     "TFG": 37,
     "Takealot Group": 100,
     "Theodo": 200,
@@ -47,9 +47,9 @@
     "impact.com": 174
   },
   "industry_counts": {
-    "Banks, insurance and financial services": 2050,
+    "Banks, insurance and financial services": 2051,
     "Fintech and payments": 563,
-    "Foreign and remote-first": 858,
+    "Foreign and remote-first": 859,
     "Product, software and e-commerce": 610,
     "Software consultancies and engineering firms": 200
   },
@@ -59,14 +59,14 @@
     "Gauteng": 1008,
     "KwaZulu-Natal": 54,
     "Western Cape": 384,
-    "unspecified": 2806
+    "unspecified": 2808
   },
   "capability_mention_counts": {
-    "AI and Machine Learning": 2048,
+    "AI and Machine Learning": 2049,
     "Analytics and BI": 612,
     "Application Development": 261,
     "Backend and Architecture": 413,
-    "Cloud": 695,
+    "Cloud": 696,
     "Data Engineering": 270,
     "Data Storage": 754,
     "Data and Analytics": 419,
@@ -76,7 +76,7 @@
     "Mobile Development": 143,
     "Programming": 1306,
     "Quality Engineering": 210,
-    "Software Delivery": 1032
+    "Software Delivery": 1034
   },
   "technology_mention_counts": {
     ".NET": 12,
@@ -84,16 +84,16 @@
     "AWS": 226,
     "Angular": 44,
     "Apache Spark": 13,
-    "Artificial Intelligence": 1396,
+    "Artificial Intelligence": 1397,
     "Azure": 152,
     "Bash": 96,
     "BigQuery": 43,
     "C": 6,
     "C#": 23,
     "C++": 78,
-    "CI/CD": 322,
+    "CI/CD": 323,
     "Cassandra": 5,
-    "Cloud Computing": 83,
+    "Cloud Computing": 84,
     "Computer Vision": 8,
     "Cypress": 6,
     "Data Engineering": 81,
@@ -110,7 +110,7 @@
     "FastAPI": 5,
     "Flask": 4,
     "Generative AI": 81,
-    "Git": 710,
+    "Git": 711,
     "GitHub Actions": 25,
     "Go": 68,
     "Google Cloud": 234,
@@ -172,13 +172,13 @@
     "scikit-learn": 14
   },
   "missing_value_counts": {
-    "province": 2806,
-    "workplace_type": 2183,
+    "province": 2808,
+    "workplace_type": 2184,
     "effective_role_level": 880,
     "industry": 0
   },
   "jobs_with_data_quality_issues_count": 408,
-  "jobs_with_extraction_warnings_count": 2031,
+  "jobs_with_extraction_warnings_count": 2032,
   "warnings": [
     "high_unknown_workplace_share"
   ]
