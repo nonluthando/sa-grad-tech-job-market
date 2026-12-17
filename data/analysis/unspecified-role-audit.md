@@ -4,13 +4,13 @@ This report reviews South African technology roles whose canonical
 `role_level` remains `unspecified`. Audit buckets are exploratory and
 do not overwrite the production classification.
 
-**Roles audited:** 143
+**Roles audited:** 144
 
 ## Likely level distribution
 
 | Likely level | Count |
 |---|---|
-| ambiguous | 50 |
+| ambiguous | 51 |
 | likely_mid_level | 60 |
 | likely_senior | 33 |
 
@@ -22,11 +22,11 @@ do not overwrite the production classification.
 | Discovery | 35 |
 | Takealot Group | 19 |
 | Impact.com | 14 |
+| Mama Money | 3 |
 | Ozow | 3 |
 | Yassir | 3 |
 | Theodo | 2 |
 | Bash | 2 |
-| Mama Money | 2 |
 | Luno | 1 |
 
 ## Roles
@@ -58,6 +58,7 @@ do not overwrite the production classification.
 | ambiguous | Impact.com | QA Engineer | No explicit evidence |
 | ambiguous | Impact.com | Software Quality Engineer (Java using Selenium) | description: At least 3 years \| description: At least 2 years |
 | ambiguous | Luno | Backend Engineer | No explicit evidence |
+| ambiguous | Mama Money | DevOps Engineer (Intermediate) | No explicit evidence |
 | ambiguous | Nedbank | Title: Data Analyst - Recons and Control | description: 3 – 5 Years \| description: 1 – 3 Years |
 | ambiguous | Nedbank | Title: Data Analyst : AI | No explicit evidence |
 | ambiguous | Nedbank | Title: Data Engineer | description: 2 to 5 years |
@@ -104,7 +105,7 @@ do not overwrite the production classification.
 | likely_mid_level | Impact.com | Email & Marketing Automation Developer | description: 3–5 years of experience |
 | likely_mid_level | Impact.com | Site Reliability Engineer | description: 3+ years |
 | likely_mid_level | Impact.com | Software engineer | description: 4 + years |
-| likely_mid_level | Mama Money | Information Security Engineer | description: 3 to 5 years |
+| likely_mid_level | Mama Money | Information Security Engineer (Intermediate) | description: 3 to 5 years |
 | likely_mid_level | Mama Money | System Administrator | description: 4+ years |
 | likely_mid_level | Nedbank | Title: ACE Software Developer | description: Min 3 years |
 | likely_mid_level | Nedbank | Title: BI Data Analyst | description: 3–5 Years |
