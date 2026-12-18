@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "source_window_start": "2026-08-08T19:57:22.760851+00:00",
-  "source_window_end": "2026-12-17T17:57:53.435459+00:00",
-  "dashboard_job_count": 4367,
-  "dashboard_skill_row_count": 9937,
+  "source_window_end": "2026-12-17T23:40:39.702262+00:00",
+  "dashboard_job_count": 4370,
+  "dashboard_skill_row_count": 9947,
   "target_market_job_count": 337,
   "non_talent_pool_target_market_job_count": 330,
   "early_career_target_job_count": 54,
   "talent_pool_job_count": 84,
-  "jobs_with_skills_count": 2296,
-  "jobs_without_skills_count": 2071,
+  "jobs_with_skills_count": 2298,
+  "jobs_without_skills_count": 2072,
   "target_jobs_with_skills_count": 284,
   "target_skill_coverage_rate": 0.8427299703264095,
   "unique_technology_count": 91,
@@ -20,20 +20,20 @@
     "internship": 151,
     "junior": 742,
     "mid_level": 269,
-    "senior": 2263,
+    "senior": 2266,
     "unspecified": 903
   },
   "workplace_type_counts": {
-    "hybrid": 495,
+    "hybrid": 496,
     "on_site": 326,
-    "remote": 1311,
+    "remote": 1313,
     "unspecified": 2235
   },
   "employer_counts": {
     "Binance": 498,
     "Canonical": 330,
     "Discovery": 400,
-    "GitLab": 551,
+    "GitLab": 553,
     "Luno": 28,
     "MOO": 51,
     "Mama Money": 24,
@@ -44,13 +44,13 @@
     "Takealot Group": 100,
     "Theodo": 202,
     "Yassir": 251,
-    "impact.com": 178
+    "impact.com": 179
   },
   "industry_counts": {
     "Banks, insurance and financial services": 2101,
     "Fintech and payments": 566,
-    "Foreign and remote-first": 881,
-    "Product, software and e-commerce": 617,
+    "Foreign and remote-first": 883,
+    "Product, software and e-commerce": 618,
     "Software consultancies and engineering firms": 202
   },
   "province_counts": {
@@ -59,32 +59,32 @@
     "Gauteng": 1036,
     "KwaZulu-Natal": 55,
     "Western Cape": 389,
-    "unspecified": 2858
+    "unspecified": 2861
   },
   "capability_mention_counts": {
-    "AI and Machine Learning": 2083,
+    "AI and Machine Learning": 2085,
     "Analytics and BI": 629,
     "Application Development": 265,
-    "Backend and Architecture": 416,
-    "Cloud": 707,
+    "Backend and Architecture": 417,
+    "Cloud": 710,
     "Data Engineering": 273,
     "Data Storage": 758,
     "Data and Analytics": 421,
     "DevOps and Platform Engineering": 1142,
-    "Enterprise Technology": 226,
+    "Enterprise Technology": 228,
     "Frontend Development": 277,
     "Mobile Development": 144,
     "Programming": 1317,
     "Quality Engineering": 212,
-    "Software Delivery": 1067
+    "Software Delivery": 1069
   },
   "technology_mention_counts": {
     ".NET": 12,
     "ASP.NET": 1,
-    "AWS": 232,
+    "AWS": 234,
     "Angular": 44,
     "Apache Spark": 13,
-    "Artificial Intelligence": 1424,
+    "Artificial Intelligence": 1426,
     "Azure": 154,
     "Bash": 97,
     "BigQuery": 43,
@@ -104,16 +104,16 @@
     "DynamoDB": 2,
     "ETL": 52,
     "Elasticsearch": 20,
-    "Event-driven Architecture": 49,
+    "Event-driven Architecture": 50,
     "Excel": 371,
     "Express.js": 13,
     "FastAPI": 5,
     "Flask": 4,
     "Generative AI": 83,
-    "Git": 736,
+    "Git": 738,
     "GitHub Actions": 26,
     "Go": 68,
-    "Google Cloud": 236,
+    "Google Cloud": 237,
     "GraphQL": 29,
     "JUnit": 6,
     "Java": 230,
@@ -151,7 +151,7 @@
     "SAP": 54,
     "SAS": 59,
     "SQL": 386,
-    "Salesforce": 159,
+    "Salesforce": 161,
     "Scala": 53,
     "Selenium": 21,
     "ServiceNow": 13,
@@ -172,13 +172,13 @@
     "scikit-learn": 14
   },
   "missing_value_counts": {
-    "province": 2858,
+    "province": 2861,
     "workplace_type": 2235,
     "effective_role_level": 903,
     "industry": 0
   },
   "jobs_with_data_quality_issues_count": 408,
-  "jobs_with_extraction_warnings_count": 2071,
+  "jobs_with_extraction_warnings_count": 2072,
   "warnings": [
     "high_unknown_workplace_share"
   ]
