@@ -1,0 +1,14 @@
+{
+  "source": "greenhouse",
+  "source_name": "Canonical",
+  "source_token": "canonical",
+  "endpoint": "https://boards-api.greenhouse.io/v1/boards/canonical/jobs?content=true",
+  "collected_at": "2026-12-18T23:44:58.353653+00:00",
+  "http_status": 200,
+  "content_type": "application/json",
+  "content_sha256": "0f2fc8b8532abab576d726ee09978f4ec621793f243d458cebe14d1878934734",
+  "byte_count": 3586472,
+  "source_job_count": 320,
+  "raw_file": "20261218T234458353653Z.json",
+  "employer_id": "canonical"
+}
