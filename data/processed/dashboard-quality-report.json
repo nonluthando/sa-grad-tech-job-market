@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "source_window_start": "2026-08-08T19:57:22.760851+00:00",
-  "source_window_end": "2026-12-20T10:10:21.137885+00:00",
-  "dashboard_job_count": 4408,
+  "source_window_end": "2026-12-20T17:22:27.192521+00:00",
+  "dashboard_job_count": 4409,
   "dashboard_skill_row_count": 10004,
   "target_market_job_count": 337,
   "non_talent_pool_target_market_job_count": 330,
   "early_career_target_job_count": 54,
   "talent_pool_job_count": 85,
   "jobs_with_skills_count": 2312,
-  "jobs_without_skills_count": 2096,
+  "jobs_without_skills_count": 2097,
   "target_jobs_with_skills_count": 284,
   "target_skill_coverage_rate": 0.8427299703264095,
   "unique_technology_count": 91,
@@ -21,11 +21,11 @@
     "junior": 754,
     "mid_level": 271,
     "senior": 2283,
-    "unspecified": 908
+    "unspecified": 909
   },
   "workplace_type_counts": {
     "hybrid": 497,
-    "on_site": 326,
+    "on_site": 327,
     "remote": 1324,
     "unspecified": 2261
   },
@@ -43,14 +43,14 @@
     "TFG": 37,
     "Takealot Group": 100,
     "Theodo": 203,
-    "Yassir": 251,
+    "Yassir": 252,
     "impact.com": 179
   },
   "industry_counts": {
     "Banks, insurance and financial services": 2127,
     "Fintech and payments": 566,
     "Foreign and remote-first": 894,
-    "Product, software and e-commerce": 618,
+    "Product, software and e-commerce": 619,
     "Software consultancies and engineering firms": 203
   },
   "province_counts": {
@@ -59,7 +59,7 @@
     "Gauteng": 1040,
     "KwaZulu-Natal": 55,
     "Western Cape": 392,
-    "unspecified": 2892
+    "unspecified": 2893
   },
   "capability_mention_counts": {
     "AI and Machine Learning": 2100,
@@ -172,13 +172,13 @@
     "scikit-learn": 14
   },
   "missing_value_counts": {
-    "province": 2892,
+    "province": 2893,
     "workplace_type": 2261,
-    "effective_role_level": 908,
+    "effective_role_level": 909,
     "industry": 0
   },
   "jobs_with_data_quality_issues_count": 408,
-  "jobs_with_extraction_warnings_count": 2096,
+  "jobs_with_extraction_warnings_count": 2097,
   "warnings": [
     "high_unknown_workplace_share"
   ]
