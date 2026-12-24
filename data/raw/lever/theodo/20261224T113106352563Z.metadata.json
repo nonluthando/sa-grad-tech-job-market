@@ -1,0 +1,14 @@
+{
+  "source": "lever",
+  "source_name": "Theodo",
+  "source_token": "theodo",
+  "endpoint": "https://api.lever.co/v0/postings/theodo?mode=json&limit=500",
+  "collected_at": "2026-12-24T11:31:06.352563+00:00",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "content_sha256": "8610c75243d4ee34e4929319bf8c598f5a7a388c9b1d1279aebd270757eaacc4",
+  "byte_count": 3732627,
+  "source_job_count": 142,
+  "raw_file": "20261223T190145389819Z.json",
+  "employer_id": "theodo"
+}
