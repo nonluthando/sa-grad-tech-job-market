@@ -1,0 +1,14 @@
+{
+  "source": "greenhouse",
+  "source_name": "Takealot Group",
+  "source_token": "takealotgroup",
+  "endpoint": "https://boards-api.greenhouse.io/v1/boards/takealotgroup/jobs?content=true",
+  "collected_at": "2026-12-25T18:45:27.749010+00:00",
+  "http_status": 200,
+  "content_type": "application/json",
+  "content_sha256": "5fc08df0ef07fa8b4a8eb3ce909b91c0fa2808c17611beb0a10ec3e04a511cd1",
+  "byte_count": 296975,
+  "source_job_count": 23,
+  "raw_file": "20261224T113106352563Z.json",
+  "employer_id": "takealot-group"
+}
