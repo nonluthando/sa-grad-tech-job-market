@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "source_window_start": "2026-08-08T19:57:22.760851+00:00",
-  "source_window_end": "2026-12-29T02:58:47.392793+00:00",
-  "dashboard_job_count": 4529,
+  "source_window_end": "2026-12-29T12:34:27.746285+00:00",
+  "dashboard_job_count": 4532,
   "dashboard_skill_row_count": 10250,
   "target_market_job_count": 338,
   "non_talent_pool_target_market_job_count": 331,
   "early_career_target_job_count": 54,
   "talent_pool_job_count": 87,
   "jobs_with_skills_count": 2365,
-  "jobs_without_skills_count": 2164,
+  "jobs_without_skills_count": 2167,
   "target_jobs_with_skills_count": 285,
   "target_skill_coverage_rate": 0.8431952662721893,
   "unique_technology_count": 91,
@@ -20,14 +20,14 @@
     "internship": 153,
     "junior": 802,
     "mid_level": 273,
-    "senior": 2330,
+    "senior": 2333,
     "unspecified": 929
   },
   "workplace_type_counts": {
     "hybrid": 505,
     "on_site": 331,
     "remote": 1357,
-    "unspecified": 2336
+    "unspecified": 2339
   },
   "employer_counts": {
     "Binance": 498,
@@ -39,7 +39,7 @@
     "Mama Money": 24,
     "Nedbank": 877,
     "Ozow": 16,
-    "Standard Bank": 920,
+    "Standard Bank": 923,
     "TFG": 37,
     "Takealot Group": 104,
     "Theodo": 205,
@@ -47,7 +47,7 @@
     "impact.com": 180
   },
   "industry_counts": {
-    "Banks, insurance and financial services": 2201,
+    "Banks, insurance and financial services": 2204,
     "Fintech and payments": 567,
     "Foreign and remote-first": 928,
     "Product, software and e-commerce": 628,
@@ -59,7 +59,7 @@
     "Gauteng": 1047,
     "KwaZulu-Natal": 55,
     "Western Cape": 404,
-    "unspecified": 2992
+    "unspecified": 2995
   },
   "capability_mention_counts": {
     "AI and Machine Learning": 2160,
@@ -172,13 +172,13 @@
     "scikit-learn": 14
   },
   "missing_value_counts": {
-    "province": 2992,
-    "workplace_type": 2336,
+    "province": 2995,
+    "workplace_type": 2339,
     "effective_role_level": 929,
     "industry": 0
   },
   "jobs_with_data_quality_issues_count": 408,
-  "jobs_with_extraction_warnings_count": 2164,
+  "jobs_with_extraction_warnings_count": 2167,
   "warnings": [
     "high_unknown_workplace_share"
   ]
