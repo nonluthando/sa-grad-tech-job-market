@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "source_window_start": "2026-08-08T19:57:22.760851+00:00",
-  "source_window_end": "2026-12-28T13:07:46.028338+00:00",
-  "dashboard_job_count": 4526,
+  "source_window_end": "2026-12-29T02:58:47.392793+00:00",
+  "dashboard_job_count": 4529,
   "dashboard_skill_row_count": 10250,
   "target_market_job_count": 338,
   "non_talent_pool_target_market_job_count": 331,
   "early_career_target_job_count": 54,
   "talent_pool_job_count": 87,
   "jobs_with_skills_count": 2365,
-  "jobs_without_skills_count": 2161,
+  "jobs_without_skills_count": 2164,
   "target_jobs_with_skills_count": 285,
   "target_skill_coverage_rate": 0.8431952662721893,
   "unique_technology_count": 91,
@@ -20,14 +20,14 @@
     "internship": 153,
     "junior": 802,
     "mid_level": 273,
-    "senior": 2327,
+    "senior": 2330,
     "unspecified": 929
   },
   "workplace_type_counts": {
     "hybrid": 505,
     "on_site": 331,
     "remote": 1357,
-    "unspecified": 2333
+    "unspecified": 2336
   },
   "employer_counts": {
     "Binance": 498,
@@ -37,9 +37,9 @@
     "Luno": 29,
     "MOO": 51,
     "Mama Money": 24,
-    "Nedbank": 876,
+    "Nedbank": 877,
     "Ozow": 16,
-    "Standard Bank": 918,
+    "Standard Bank": 920,
     "TFG": 37,
     "Takealot Group": 104,
     "Theodo": 205,
@@ -47,7 +47,7 @@
     "impact.com": 180
   },
   "industry_counts": {
-    "Banks, insurance and financial services": 2198,
+    "Banks, insurance and financial services": 2201,
     "Fintech and payments": 567,
     "Foreign and remote-first": 928,
     "Product, software and e-commerce": 628,
@@ -56,10 +56,10 @@
   "province_counts": {
     "Eastern Cape": 23,
     "Free State": 8,
-    "Gauteng": 1046,
+    "Gauteng": 1047,
     "KwaZulu-Natal": 55,
     "Western Cape": 404,
-    "unspecified": 2990
+    "unspecified": 2992
   },
   "capability_mention_counts": {
     "AI and Machine Learning": 2160,
@@ -172,13 +172,13 @@
     "scikit-learn": 14
   },
   "missing_value_counts": {
-    "province": 2990,
-    "workplace_type": 2333,
+    "province": 2992,
+    "workplace_type": 2336,
     "effective_role_level": 929,
     "industry": 0
   },
   "jobs_with_data_quality_issues_count": 408,
-  "jobs_with_extraction_warnings_count": 2161,
+  "jobs_with_extraction_warnings_count": 2164,
   "warnings": [
     "high_unknown_workplace_share"
   ]
