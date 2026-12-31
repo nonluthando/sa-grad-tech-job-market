@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "source_window_start": "2026-08-08T19:57:22.760851+00:00",
-  "source_window_end": "2026-12-31T01:04:18.084564+00:00",
-  "dashboard_job_count": 4549,
-  "dashboard_skill_row_count": 10258,
+  "source_window_end": "2026-12-31T12:22:26.880394+00:00",
+  "dashboard_job_count": 4555,
+  "dashboard_skill_row_count": 10259,
   "target_market_job_count": 338,
   "non_talent_pool_target_market_job_count": 331,
   "early_career_target_job_count": 54,
-  "talent_pool_job_count": 87,
-  "jobs_with_skills_count": 2366,
-  "jobs_without_skills_count": 2183,
+  "talent_pool_job_count": 88,
+  "jobs_with_skills_count": 2367,
+  "jobs_without_skills_count": 2188,
   "target_jobs_with_skills_count": 285,
   "target_skill_coverage_rate": 0.8431952662721893,
   "unique_technology_count": 91,
@@ -18,16 +18,16 @@
   "role_level_counts": {
     "graduate": 42,
     "internship": 153,
-    "junior": 813,
+    "junior": 815,
     "mid_level": 274,
-    "senior": 2337,
-    "unspecified": 930
+    "senior": 2338,
+    "unspecified": 933
   },
   "workplace_type_counts": {
     "hybrid": 506,
     "on_site": 331,
     "remote": 1357,
-    "unspecified": 2355
+    "unspecified": 2361
   },
   "employer_counts": {
     "Binance": 498,
@@ -37,9 +37,9 @@
     "Luno": 29,
     "MOO": 51,
     "Mama Money": 24,
-    "Nedbank": 884,
+    "Nedbank": 888,
     "Ozow": 16,
-    "Standard Bank": 932,
+    "Standard Bank": 934,
     "TFG": 37,
     "Takealot Group": 104,
     "Theodo": 205,
@@ -47,23 +47,23 @@
     "impact.com": 180
   },
   "industry_counts": {
-    "Banks, insurance and financial services": 2220,
+    "Banks, insurance and financial services": 2226,
     "Fintech and payments": 567,
     "Foreign and remote-first": 928,
     "Product, software and e-commerce": 629,
     "Software consultancies and engineering firms": 205
   },
   "province_counts": {
-    "Eastern Cape": 23,
+    "Eastern Cape": 24,
     "Free State": 8,
-    "Gauteng": 1054,
+    "Gauteng": 1057,
     "KwaZulu-Natal": 55,
     "Western Cape": 404,
-    "unspecified": 3005
+    "unspecified": 3007
   },
   "capability_mention_counts": {
     "AI and Machine Learning": 2162,
-    "Analytics and BI": 639,
+    "Analytics and BI": 640,
     "Application Development": 275,
     "Backend and Architecture": 427,
     "Cloud": 730,
@@ -105,7 +105,7 @@
     "ETL": 53,
     "Elasticsearch": 20,
     "Event-driven Architecture": 51,
-    "Excel": 377,
+    "Excel": 378,
     "Express.js": 13,
     "FastAPI": 6,
     "Flask": 4,
@@ -172,13 +172,13 @@
     "scikit-learn": 14
   },
   "missing_value_counts": {
-    "province": 3005,
-    "workplace_type": 2355,
-    "effective_role_level": 930,
+    "province": 3007,
+    "workplace_type": 2361,
+    "effective_role_level": 933,
     "industry": 0
   },
   "jobs_with_data_quality_issues_count": 408,
-  "jobs_with_extraction_warnings_count": 2183,
+  "jobs_with_extraction_warnings_count": 2188,
   "warnings": [
     "high_unknown_workplace_share"
   ]
