@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "source_window_start": "2026-08-08T19:57:22.760851+00:00",
-  "source_window_end": "2026-12-31T12:22:26.880394+00:00",
-  "dashboard_job_count": 4555,
-  "dashboard_skill_row_count": 10259,
+  "source_window_end": "2027-01-01T01:26:02.586455+00:00",
+  "dashboard_job_count": 4556,
+  "dashboard_skill_row_count": 10261,
   "target_market_job_count": 338,
   "non_talent_pool_target_market_job_count": 331,
   "early_career_target_job_count": 54,
   "talent_pool_job_count": 88,
-  "jobs_with_skills_count": 2367,
+  "jobs_with_skills_count": 2368,
   "jobs_without_skills_count": 2188,
   "target_jobs_with_skills_count": 285,
   "target_skill_coverage_rate": 0.8431952662721893,
@@ -20,18 +20,18 @@
     "internship": 153,
     "junior": 815,
     "mid_level": 274,
-    "senior": 2338,
+    "senior": 2339,
     "unspecified": 933
   },
   "workplace_type_counts": {
     "hybrid": 506,
     "on_site": 331,
-    "remote": 1357,
+    "remote": 1358,
     "unspecified": 2361
   },
   "employer_counts": {
     "Binance": 498,
-    "Canonical": 331,
+    "Canonical": 332,
     "Discovery": 404,
     "GitLab": 597,
     "Luno": 29,
@@ -49,7 +49,7 @@
   "industry_counts": {
     "Banks, insurance and financial services": 2226,
     "Fintech and payments": 567,
-    "Foreign and remote-first": 928,
+    "Foreign and remote-first": 929,
     "Product, software and e-commerce": 629,
     "Software consultancies and engineering firms": 205
   },
@@ -59,17 +59,17 @@
     "Gauteng": 1057,
     "KwaZulu-Natal": 55,
     "Western Cape": 404,
-    "unspecified": 3007
+    "unspecified": 3008
   },
   "capability_mention_counts": {
-    "AI and Machine Learning": 2162,
+    "AI and Machine Learning": 2163,
     "Analytics and BI": 640,
     "Application Development": 275,
     "Backend and Architecture": 427,
     "Cloud": 730,
     "Data Engineering": 284,
     "Data Storage": 772,
-    "Data and Analytics": 428,
+    "Data and Analytics": 429,
     "DevOps and Platform Engineering": 1170,
     "Enterprise Technology": 240,
     "Frontend Development": 282,
@@ -84,7 +84,7 @@
     "AWS": 242,
     "Angular": 45,
     "Apache Spark": 13,
-    "Artificial Intelligence": 1480,
+    "Artificial Intelligence": 1481,
     "Azure": 156,
     "Bash": 99,
     "BigQuery": 45,
@@ -97,7 +97,7 @@
     "Computer Vision": 8,
     "Cypress": 6,
     "Data Engineering": 87,
-    "Data Science": 408,
+    "Data Science": 409,
     "Databricks": 37,
     "Django": 5,
     "Docker": 204,
@@ -172,7 +172,7 @@
     "scikit-learn": 14
   },
   "missing_value_counts": {
-    "province": 3007,
+    "province": 3008,
     "workplace_type": 2361,
     "effective_role_level": 933,
     "industry": 0

@@ -1,0 +1,14 @@
+{
+  "source": "greenhouse",
+  "source_name": "GitLab",
+  "source_token": "gitlab",
+  "endpoint": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
+  "collected_at": "2027-01-01T01:26:02.586455+00:00",
+  "http_status": 200,
+  "content_type": "application/json",
+  "content_sha256": "cfa60b69e164593f971760e49d5466a8e5df36ceaecd108093e9d149fc332aec",
+  "byte_count": 3680524,
+  "source_job_count": 242,
+  "raw_file": "20270101T012602586455Z.json",
+  "employer_id": "gitlab"
+}
